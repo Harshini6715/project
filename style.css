@@ -1,0 +1,63 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fff;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    align-items: center;
+    background: #000;
+}
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+header .logo {
+    width: 120px;
+}
+.hero {
+    background: #111;
+    color: white;
+    padding: 80px;
+    text-align: center;
+}
+.title {
+    text-align: center;
+    margin: 20px 0;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.video-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: white;
+}
+.team-section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.team-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.form-container input, .form-container textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 8px;
+}
+button {
+    padding: 10px 25px;
+    background: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
